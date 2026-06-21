@@ -3,7 +3,7 @@ const MEME_IMAGES = [
   'meme/6.png', 'meme/7.png', 'meme/8.png', 'meme/9.png'
 ];
 
-const CA = 'jetchuasoon';
+const CA = '6jbx2PGZfXNaXxXSLzsUse5xQet3E5qnJqpMRso6pump';
 const MASCOT = 'logo.jpg';
 
 document.addEventListener('DOMContentLoaded', () => {
